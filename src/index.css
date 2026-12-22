@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme{--color-encre:#3b2350;--color-lilas:#e9defa;--color-peche:#ffe0d2;--color-menthe:#d5f2e6;--color-rose:#d6336c;--font-titre:Fredoka,system-ui,sans-serif}
+body{@apply bg-lilas text-encre font-titre}
+.champ{@apply w-full rounded-xl border-2 border-encre/15 bg-white p-3 focus:border-rose outline-none}
+.btn{@apply inline-block rounded-full bg-rose px-6 py-3 font-semibold text-white cursor-pointer transition hover:scale-105 disabled:opacity-40}
+.carte{@apply rounded-3xl bg-white p-5 shadow-lg shadow-encre/10}
+.confetti{position:fixed;top:-2rem;animation:chute 3s ease-in forwards;pointer-events:none}
+@keyframes chute{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.confetti{display:none}}
